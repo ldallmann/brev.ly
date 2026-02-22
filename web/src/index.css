@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --border-angle: 0deg;
+    --background: 44 44% 17%;
+    --foreground: 0 0% 20%;
+    --primary: 232 33% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 88%;
+    --secondary-foreground: 0 0% 40%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 20%;
+    --muted: 0 0% 60%;
+    --muted-foreground: 0 0% 40%;
+    --border: 0 0% 80%;
+    --input: 0 0% 80%;
+    --ring: 232 33% 65%;
+  }
+
+  body {
+    @apply antialiased bg-white;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
